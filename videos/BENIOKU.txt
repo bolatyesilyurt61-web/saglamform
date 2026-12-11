@@ -1,0 +1,13 @@
+Örnek videolar bu klasöre konur. Her hareketin videosu şu adla yüklenmelidir:
+
+squat.mp4     Squat
+sinav.mp4     Şınav
+lunge.mp4     Lunge
+curl.mp4      Biseps curl
+plank.mp4     Plank
+dribble.mp4   Top sürme
+sut.mp4       Şut (atış)
+savunma.mp4   Savunma duruşu
+
+.webm ya da .mov uzantısı da olur. GitHub'a web üzerinden yüklenen tek dosya en fazla 25 MB olabilir;
+kısa (10-20 saniyelik) ve 720p bir video yeterlidir. Videodaki kişilerden izin alın.
